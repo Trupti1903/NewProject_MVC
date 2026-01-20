@@ -1,0 +1,32 @@
+﻿@model NewProject_MVC.Models.student
+@{
+
+    ViewBag.Title = "Addstudent";
+}
+
+<h2>Addstudent</h2>
+
+<form action="/" method="post">
+
+    <div class="from-floating mb-3">
+
+        @Html.TextBoxFor(m => m.studentName, new { @Class = "from-control", id = "floatingInput", placeholder = "name", })
+
+        @*<input type="text" Class="from-control" id="floatingInput" placeholder="name" *@
+        <label for="NAME">STUDENT NAME</label>
+
+        @*@Html.ValidateFor(m => m.Studentname, new { @Class = "from-control", id = "floatingInput", placeholder = "name", })*@
+
+
+        <div class="form-floating mb-3">
+            <input type="email" class="form-control" id="name" placeholder="name@example.com">
+            <label for="name">Student name</label>
+        </div>
+        <div class="form-floating">
+            <input type="password" class="form-control" id="city" placeholder="Password">
+            <label for="city">Student city</label>
+        </div>
+        <div class="col-auto">
+            <button type="submit" class="btn btn-primary mb-3">Confirm identity</button>
+        </div>
+</form>
